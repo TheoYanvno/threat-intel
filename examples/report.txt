@@ -1,0 +1,8 @@
+Incident note, 2026-12-20
+
+A staff member received an email from billing@invoice-portal-7731.example asking them to "confirm the invoice".
+The link went to hxxps://invoice-portal-7731[.]example/view/INV-2231.html, which offered a download named
+INV-2231.pdf.exe. Its SHA-256 was d2f7e1c5a9b8f0e3c4d1a6b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7.
+
+After it ran, the laptop connected to 198.51.100.23 on port 443 and to cdn-sync-update[.]example.
+Our own file server (10.0.0.5) was then scanned from the laptop.

@@ -1,0 +1,8 @@
+indicator,type,confidence,first_seen,tags,note
+203.0.113.45,ip,80,2026-12-18T09:12:00Z,ssh-bruteforce;scanner,Hit the lab SSH server 400 times
+203.0.113.0/28,cidr,50,2026-12-15T00:00:00Z,scanner,Range used by the same scanner
+login-verify-account.example,domain,85,2026-12-19T14:00:00Z,phishing,Look-alike sign-in page
+https://login-verify-account.example/secure/update.php?id=4,url,90,2026-12-19T14:00:00Z,phishing,
+d2f7e1c5a9b8f0e3c4d1a6b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7,sha256,95,2026-12-17T10:30:00Z,ransomware,Encryptor dropped by the phishing page
+192.168.1.10,ip,90,2026-12-18T09:00:00Z,,A private address (skipped)
+not-an-indicator,domain,50,,,Invalid (skipped)
